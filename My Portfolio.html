@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Silent Hawe | Portfolio</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<header>
+  <h1 class="logo">Silent Hawe</h1>
+  <nav>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <h2>Hello, I'm</h2>
+  <h1>Silent Hawe</h1>
+  <h3><span class="typing"></span></h3>
+  <button onclick="scrollToSection('projects')">View Work</button>
+</section>
+
+<section id="about" class="section">
+  <h2>About Me</h2>
+  <p>
+    I'm a Front-End Developer with 4+ years of experience building modern,
+    responsive, and high-performance web applications using JavaScript.
+  </p>
+</section>
+
+<section id="skills" class="section">
+  <h2>Skills</h2>
+  <div class="skills">
+    <div>JavaScript</div>
+    <div>React</div>
+    <div>HTML5</div>
+    <div>CSS3</div>
+    <div>Tailwind</div>
+    <div>Git</div>
+  </div>
+</section>
+
+<section id="projects" class="section">
+  <h2>Projects</h2>
+  <div class="projects">
+    <div class="card">
+      <h3>Portfolio Website</h3>
+      <p>Modern responsive portfolio using JS animations.</p>
+    </div>
+    <div class="card">
+      <h3>E-commerce App</h3>
+      <p>Shopping platform with cart and API integration.</p>
+    </div>
+    <div class="card">
+      <h3>Dashboard UI</h3>
+      <p>Interactive admin dashboard with charts.</p>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="section">
+  <h2>Contact</h2>
+  <p>Let's work together.</p>
+  <button onclick="contactMe()">Get In Touch</button>
+</section>
+
+<footer>
+  <p>© 2026 Silent Hawe</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
